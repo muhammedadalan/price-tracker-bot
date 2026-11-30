@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Örnek Kitap - A Light in the Attic",
+    "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "css_selector": "p.price_color",
+    "target_price": 60.0
+  }
+]
